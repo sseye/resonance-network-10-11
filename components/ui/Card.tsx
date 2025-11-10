@@ -10,7 +10,7 @@ interface CardProps {
 export function Card({ children, className = '' }: CardProps) {
   return (
     <View
-      style={tw`bg-white rounded-2xl shadow-lg p-6 ${className}`}
+      style={tw`bg-white dark:bg-gray-900/80 border border-gray-100 dark:border-gray-800 rounded-2xl shadow-sm p-5 ${className}`}
     >
       {children}
     </View>

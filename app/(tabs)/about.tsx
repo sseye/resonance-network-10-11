@@ -19,7 +19,12 @@ export default function AboutScreen() {
         <Card className="mb-6">
           <CardContent>
             <View style={tw`items-center py-4`}>
-              <View style={tw`bg-gradient-to-r from-blue-600 to-purple-600 rounded-full w-20 h-20 items-center justify-center mb-4`}>
+              <View
+                style={[
+                  tw`rounded-full w-20 h-20 items-center justify-center mb-4`,
+                  { backgroundColor: '#4c1d95' },
+                ]}
+              >
                 <Text style={tw`text-3xl font-bold text-white`}>D</Text>
               </View>
               <Text style={tw`text-2xl font-bold text-gray-900 mb-2`}>
